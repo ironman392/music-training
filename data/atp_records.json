@@ -1,0 +1,25 @@
+[
+  {
+    "atp_id": "ATP-2026-02-23-001",
+    "created_date": "2026-02-23",
+    "graduated_date": null,
+    "concept": {
+      "name": "pentatonic skill switching on 6 string",
+      "route": 2,
+      "type": "scale"
+    },
+    "session_record": {
+      "bpm_reached": "80",
+      "what_felt_clear": "my finger is getting familiar with 4/4 beat using 4 and 8 notes. the original pattern is fully memorized. the sound goes from home to home.",
+      "what_felt_stuck": "the E position is still hard to play. I cannot fully catch the beat using 8 notes. I fell like robort since i cannot move freely among the neck yet.",
+      "my_words": "i need to build up this skill with rhythm and beat. I hope i can play the solo in any song i want to create some sound. I still do not know whether this pracice will help me to write song or it just add decorations on the melody."
+    },
+    "review_history": [],
+    "maintenance": {
+      "interval_days": 14,
+      "next_review": "2026-03-09",
+      "degradation_flag": false
+    },
+    "available_to_path3": false
+  }
+]
